@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 *_report.txt
+model*.joblib
+results/
+release/
+dataset_backup/
+audio/tmp_*.mp3

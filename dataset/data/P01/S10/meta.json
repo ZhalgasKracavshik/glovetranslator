@@ -1,0 +1,252 @@
+{
+  "who": "P01",
+  "session": "S10",
+  "hand": "right",
+  "date": "2026-12-10T21:29:13",
+  "fs_hz": 50,
+  "window_s": 2.0,
+  "channels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "channels_present": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "units": {
+    "F1-F5": "V, divider 3V3-flex-node-47k-GND",
+    "ax,ay,az": "g",
+    "gx,gy,gz": "deg/s"
+  },
+  "firmware": "glove_stream.ino",
+  "calibration": {
+    "open": [
+      2.1972999572753906,
+      2.2727999687194824,
+      2.1503500938415527,
+      2.339099884033203,
+      2.3080999851226807
+    ],
+    "fist": [
+      2.1257998943328857,
+      2.243299961090088,
+      2.1296000480651855,
+      2.3159000873565674,
+      2.2469000816345215
+    ],
+    "span": [
+      -0.07150006294250488,
+      -0.02950000762939453,
+      -0.020750045776367188,
+      -0.023199796676635742,
+      -0.06119990348815918
+    ]
+  },
+  "gestures": [
+    {
+      "key": "rest",
+      "word": "тыныш"
+    },
+    {
+      "key": "apteka",
+      "word": "аптека"
+    },
+    {
+      "key": "qaida",
+      "word": "қайда"
+    },
+    {
+      "key": "baru",
+      "word": "бару"
+    },
+    {
+      "key": "kelu",
+      "word": "келу"
+    }
+  ],
+  "reps_planned": 6,
+  "fake": false,
+  "note": "",
+  "recordings": [
+    {
+      "gesture": "apteka",
+      "rep": 1,
+      "file": "apteka/01.csv"
+    },
+    {
+      "gesture": "baru",
+      "rep": 1,
+      "file": "baru/01.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 1,
+      "file": "rest/01.csv"
+    },
+    {
+      "gesture": "qaida",
+      "rep": 1,
+      "file": "qaida/01.csv"
+    },
+    {
+      "gesture": "kelu",
+      "rep": 1,
+      "file": "kelu/01.csv"
+    },
+    {
+      "gesture": "baru",
+      "rep": 2,
+      "file": "baru/02.csv"
+    },
+    {
+      "gesture": "apteka",
+      "rep": 2,
+      "file": "apteka/02.csv"
+    },
+    {
+      "gesture": "kelu",
+      "rep": 2,
+      "file": "kelu/02.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 2,
+      "file": "rest/02.csv"
+    },
+    {
+      "gesture": "qaida",
+      "rep": 2,
+      "file": "qaida/02.csv"
+    },
+    {
+      "gesture": "baru",
+      "rep": 3,
+      "file": "baru/03.csv"
+    },
+    {
+      "gesture": "qaida",
+      "rep": 3,
+      "file": "qaida/03.csv"
+    },
+    {
+      "gesture": "apteka",
+      "rep": 3,
+      "file": "apteka/03.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 3,
+      "file": "rest/03.csv"
+    },
+    {
+      "gesture": "kelu",
+      "rep": 3,
+      "file": "kelu/03.csv"
+    },
+    {
+      "gesture": "kelu",
+      "rep": 4,
+      "file": "kelu/04.csv"
+    },
+    {
+      "gesture": "qaida",
+      "rep": 4,
+      "file": "qaida/04.csv"
+    },
+    {
+      "gesture": "baru",
+      "rep": 4,
+      "file": "baru/04.csv"
+    },
+    {
+      "gesture": "apteka",
+      "rep": 4,
+      "file": "apteka/04.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 4,
+      "file": "rest/04.csv"
+    },
+    {
+      "gesture": "baru",
+      "rep": 5,
+      "file": "baru/05.csv"
+    },
+    {
+      "gesture": "kelu",
+      "rep": 5,
+      "file": "kelu/05.csv"
+    },
+    {
+      "gesture": "apteka",
+      "rep": 5,
+      "file": "apteka/05.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 5,
+      "file": "rest/05.csv"
+    },
+    {
+      "gesture": "qaida",
+      "rep": 5,
+      "file": "qaida/05.csv"
+    },
+    {
+      "gesture": "qaida",
+      "rep": 6,
+      "file": "qaida/06.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 6,
+      "file": "rest/06.csv"
+    },
+    {
+      "gesture": "kelu",
+      "rep": 6,
+      "file": "kelu/06.csv"
+    },
+    {
+      "gesture": "baru",
+      "rep": 6,
+      "file": "baru/06.csv"
+    },
+    {
+      "gesture": "apteka",
+      "rep": 6,
+      "file": "apteka/06.csv"
+    }
+  ]
+}
