@@ -1,0 +1,7 @@
+pyserial
+numpy
+scikit-learn
+joblib
+matplotlib
+pygame
+edge-tts

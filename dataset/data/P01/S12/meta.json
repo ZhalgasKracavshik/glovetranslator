@@ -1,0 +1,258 @@
+{
+  "who": "P01",
+  "session": "S12",
+  "hand": "right",
+  "date": "2026-12-10T21:50:56",
+  "fs_hz": 50,
+  "window_s": 2.0,
+  "channels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "channels_present": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "units": {
+    "F1-F5": "V, divider 3V3-flex-node-47k-GND",
+    "ax,ay,az": "g",
+    "gx,gy,gz": "deg/s"
+  },
+  "firmware": "glove_stream.ino",
+  "calibration": {
+    "open": [
+      2.212399959564209,
+      2.284600019454956,
+      2.157399892807007,
+      2.341399908065796,
+      2.309999942779541
+    ],
+    "fist": [
+      2.1266000270843506,
+      2.233099937438965,
+      2.1168999671936035,
+      2.313999891281128,
+      2.256999969482422
+    ],
+    "span": [
+      -0.0857999324798584,
+      -0.05150008201599121,
+      -0.04049992561340332,
+      -0.02740001678466797,
+      -0.05299997329711914
+    ]
+  },
+  "gestures": [
+    {
+      "key": "rest",
+      "word": "тыныш"
+    },
+    {
+      "key": "komek",
+      "word": "көмек"
+    },
+    {
+      "key": "kerek",
+      "word": "керек"
+    },
+    {
+      "key": "darigar",
+      "word": "дәрігер"
+    }
+  ],
+  "reps_planned": 8,
+  "fake": false,
+  "note": "",
+  "recordings": [
+    {
+      "gesture": "rest",
+      "rep": 1,
+      "file": "rest/01.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 1,
+      "file": "kerek/01.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 1,
+      "file": "komek/01.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 1,
+      "file": "darigar/01.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 2,
+      "file": "rest/02.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 2,
+      "file": "kerek/02.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 2,
+      "file": "darigar/02.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 2,
+      "file": "komek/02.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 3,
+      "file": "kerek/03.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 3,
+      "file": "rest/03.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 3,
+      "file": "komek/03.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 3,
+      "file": "darigar/03.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 4,
+      "file": "komek/04.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 4,
+      "file": "darigar/04.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 4,
+      "file": "rest/04.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 4,
+      "file": "kerek/04.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 5,
+      "file": "darigar/05.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 5,
+      "file": "kerek/05.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 5,
+      "file": "rest/05.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 5,
+      "file": "komek/05.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 6,
+      "file": "rest/06.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 6,
+      "file": "kerek/06.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 6,
+      "file": "darigar/06.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 6,
+      "file": "komek/06.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 7,
+      "file": "kerek/07.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 7,
+      "file": "darigar/07.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 7,
+      "file": "rest/07.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 7,
+      "file": "komek/07.csv"
+    },
+    {
+      "gesture": "darigar",
+      "rep": 8,
+      "file": "darigar/08.csv"
+    },
+    {
+      "gesture": "kerek",
+      "rep": 8,
+      "file": "kerek/08.csv"
+    },
+    {
+      "gesture": "komek",
+      "rep": 8,
+      "file": "komek/08.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 8,
+      "file": "rest/08.csv"
+    }
+  ]
+}

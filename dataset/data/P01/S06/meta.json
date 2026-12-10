@@ -1,0 +1,252 @@
+{
+  "who": "P01",
+  "session": "S06",
+  "hand": "right",
+  "date": "2026-12-10T09:39:02",
+  "fs_hz": 50,
+  "window_s": 2.0,
+  "channels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "channels_present": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "units": {
+    "F1-F5": "V, divider 3V3-flex-node-47k-GND",
+    "ax,ay,az": "g",
+    "gx,gy,gz": "deg/s"
+  },
+  "firmware": "glove_stream.ino",
+  "calibration": {
+    "open": [
+      2.2225000858306885,
+      2.300800085067749,
+      2.1738998889923096,
+      2.3580000400543213,
+      2.3324999809265137
+    ],
+    "fist": [
+      2.140349864959717,
+      2.259850025177002,
+      2.1349000930786133,
+      2.330399990081787,
+      2.2858500480651855
+    ],
+    "span": [
+      -0.08215022087097168,
+      -0.04095005989074707,
+      -0.03899979591369629,
+      -0.02760004997253418,
+      -0.046649932861328125
+    ]
+  },
+  "gestures": [
+    {
+      "key": "rest",
+      "word": "тыныш"
+    },
+    {
+      "key": "ga",
+      "word": "+ға"
+    },
+    {
+      "key": "dan",
+      "word": "+дан"
+    },
+    {
+      "key": "otken",
+      "word": "+өткен шақ"
+    },
+    {
+      "key": "zhatyr",
+      "word": "+жатыр"
+    }
+  ],
+  "reps_planned": 6,
+  "fake": false,
+  "note": "",
+  "recordings": [
+    {
+      "gesture": "ga",
+      "rep": 1,
+      "file": "ga/01.csv"
+    },
+    {
+      "gesture": "dan",
+      "rep": 1,
+      "file": "dan/01.csv"
+    },
+    {
+      "gesture": "otken",
+      "rep": 1,
+      "file": "otken/01.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 1,
+      "file": "rest/01.csv"
+    },
+    {
+      "gesture": "zhatyr",
+      "rep": 1,
+      "file": "zhatyr/01.csv"
+    },
+    {
+      "gesture": "ga",
+      "rep": 2,
+      "file": "ga/02.csv"
+    },
+    {
+      "gesture": "otken",
+      "rep": 2,
+      "file": "otken/02.csv"
+    },
+    {
+      "gesture": "zhatyr",
+      "rep": 2,
+      "file": "zhatyr/02.csv"
+    },
+    {
+      "gesture": "dan",
+      "rep": 2,
+      "file": "dan/02.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 2,
+      "file": "rest/02.csv"
+    },
+    {
+      "gesture": "dan",
+      "rep": 3,
+      "file": "dan/03.csv"
+    },
+    {
+      "gesture": "zhatyr",
+      "rep": 3,
+      "file": "zhatyr/03.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 3,
+      "file": "rest/03.csv"
+    },
+    {
+      "gesture": "otken",
+      "rep": 3,
+      "file": "otken/03.csv"
+    },
+    {
+      "gesture": "ga",
+      "rep": 3,
+      "file": "ga/03.csv"
+    },
+    {
+      "gesture": "zhatyr",
+      "rep": 4,
+      "file": "zhatyr/04.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 4,
+      "file": "rest/04.csv"
+    },
+    {
+      "gesture": "otken",
+      "rep": 4,
+      "file": "otken/04.csv"
+    },
+    {
+      "gesture": "dan",
+      "rep": 4,
+      "file": "dan/04.csv"
+    },
+    {
+      "gesture": "ga",
+      "rep": 4,
+      "file": "ga/04.csv"
+    },
+    {
+      "gesture": "otken",
+      "rep": 5,
+      "file": "otken/05.csv"
+    },
+    {
+      "gesture": "dan",
+      "rep": 5,
+      "file": "dan/05.csv"
+    },
+    {
+      "gesture": "ga",
+      "rep": 5,
+      "file": "ga/05.csv"
+    },
+    {
+      "gesture": "zhatyr",
+      "rep": 5,
+      "file": "zhatyr/05.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 5,
+      "file": "rest/05.csv"
+    },
+    {
+      "gesture": "otken",
+      "rep": 6,
+      "file": "otken/06.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 6,
+      "file": "rest/06.csv"
+    },
+    {
+      "gesture": "zhatyr",
+      "rep": 6,
+      "file": "zhatyr/06.csv"
+    },
+    {
+      "gesture": "ga",
+      "rep": 6,
+      "file": "ga/06.csv"
+    },
+    {
+      "gesture": "dan",
+      "rep": 6,
+      "file": "dan/06.csv"
+    }
+  ]
+}

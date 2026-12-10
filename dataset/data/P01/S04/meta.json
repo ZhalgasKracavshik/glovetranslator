@@ -1,0 +1,252 @@
+{
+  "who": "P01",
+  "session": "S04",
+  "hand": "right",
+  "date": "2026-12-10T09:30:04",
+  "fs_hz": 50,
+  "window_s": 2.0,
+  "channels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "channels_present": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "palm_ax",
+    "palm_ay",
+    "palm_az",
+    "palm_gx",
+    "palm_gy",
+    "palm_gz",
+    "arm_ax",
+    "arm_ay",
+    "arm_az",
+    "arm_gx",
+    "arm_gy",
+    "arm_gz"
+  ],
+  "units": {
+    "F1-F5": "V, divider 3V3-flex-node-47k-GND",
+    "ax,ay,az": "g",
+    "gx,gy,gz": "deg/s"
+  },
+  "firmware": "glove_stream.ino",
+  "calibration": {
+    "open": [
+      2.2314000129699707,
+      2.295599937438965,
+      2.1684999465942383,
+      2.3529999256134033,
+      2.3299999237060547
+    ],
+    "fist": [
+      2.1391000747680664,
+      2.2544000148773193,
+      2.128499984741211,
+      2.3252999782562256,
+      2.2774999141693115
+    ],
+    "span": [
+      -0.0922999382019043,
+      -0.04119992256164551,
+      -0.039999961853027344,
+      -0.027699947357177734,
+      -0.052500009536743164
+    ]
+  },
+  "gestures": [
+    {
+      "key": "rest",
+      "word": "тыныш"
+    },
+    {
+      "key": "salem",
+      "word": "сәлем"
+    },
+    {
+      "key": "men",
+      "word": "мен"
+    },
+    {
+      "key": "at",
+      "word": "ат (есім)"
+    },
+    {
+      "key": "zhalgas",
+      "word": "Жалғас"
+    }
+  ],
+  "reps_planned": 6,
+  "fake": false,
+  "note": "",
+  "recordings": [
+    {
+      "gesture": "salem",
+      "rep": 1,
+      "file": "salem/01.csv"
+    },
+    {
+      "gesture": "zhalgas",
+      "rep": 1,
+      "file": "zhalgas/01.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 1,
+      "file": "rest/01.csv"
+    },
+    {
+      "gesture": "at",
+      "rep": 1,
+      "file": "at/01.csv"
+    },
+    {
+      "gesture": "men",
+      "rep": 1,
+      "file": "men/01.csv"
+    },
+    {
+      "gesture": "at",
+      "rep": 2,
+      "file": "at/02.csv"
+    },
+    {
+      "gesture": "zhalgas",
+      "rep": 2,
+      "file": "zhalgas/02.csv"
+    },
+    {
+      "gesture": "salem",
+      "rep": 2,
+      "file": "salem/02.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 2,
+      "file": "rest/02.csv"
+    },
+    {
+      "gesture": "men",
+      "rep": 2,
+      "file": "men/02.csv"
+    },
+    {
+      "gesture": "zhalgas",
+      "rep": 3,
+      "file": "zhalgas/03.csv"
+    },
+    {
+      "gesture": "salem",
+      "rep": 3,
+      "file": "salem/03.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 3,
+      "file": "rest/03.csv"
+    },
+    {
+      "gesture": "at",
+      "rep": 3,
+      "file": "at/03.csv"
+    },
+    {
+      "gesture": "men",
+      "rep": 3,
+      "file": "men/03.csv"
+    },
+    {
+      "gesture": "at",
+      "rep": 4,
+      "file": "at/04.csv"
+    },
+    {
+      "gesture": "men",
+      "rep": 4,
+      "file": "men/04.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 4,
+      "file": "rest/04.csv"
+    },
+    {
+      "gesture": "salem",
+      "rep": 4,
+      "file": "salem/04.csv"
+    },
+    {
+      "gesture": "zhalgas",
+      "rep": 4,
+      "file": "zhalgas/04.csv"
+    },
+    {
+      "gesture": "men",
+      "rep": 5,
+      "file": "men/05.csv"
+    },
+    {
+      "gesture": "salem",
+      "rep": 5,
+      "file": "salem/05.csv"
+    },
+    {
+      "gesture": "at",
+      "rep": 5,
+      "file": "at/05.csv"
+    },
+    {
+      "gesture": "zhalgas",
+      "rep": 5,
+      "file": "zhalgas/05.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 5,
+      "file": "rest/05.csv"
+    },
+    {
+      "gesture": "rest",
+      "rep": 6,
+      "file": "rest/06.csv"
+    },
+    {
+      "gesture": "salem",
+      "rep": 6,
+      "file": "salem/06.csv"
+    },
+    {
+      "gesture": "men",
+      "rep": 6,
+      "file": "men/06.csv"
+    },
+    {
+      "gesture": "zhalgas",
+      "rep": 6,
+      "file": "zhalgas/06.csv"
+    },
+    {
+      "gesture": "at",
+      "rep": 6,
+      "file": "at/06.csv"
+    }
+  ]
+}
